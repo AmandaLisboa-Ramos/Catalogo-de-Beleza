@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Beleza</title>
+    <link rel="icon" type="image/png" href="./inventar.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Catálogo de Beleza</h1>
+        <nav>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="sobre.html" class="nav-link">Sobre</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Lista de Itens</h2>
+            <div class="filtro">
+                <label for="categoria">Filtrar por categoria:</label>
+                <select id="categoria">
+                    <option value="todas">Todas</option>
+                    <option value="cabelo">Cabelo</option>
+                    <option value="maquiagem">Maquiagem</option>
+                    <option value="perfumes">Perfumes</option>
+                </select>
+            </div>
+            <div class="item-list" id="itemList">
+            </div>
+        </section>
+    </main>
+
+    <div id="itemModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="fecharModal()">&times;</span>
+            <img id="modalImage" src="" alt="Imagem do Produto" class="modal-image">
+            <h3 id="modalNome">Nome</h3>
+            <span id="modalCategoria" class="item-categoria">Categoria</span>
+            <p id="modalPreco" class="modal-preco">Preço</p>
+            <p id="modalDescricao" class="modal-descricao">Descrição</p>
+        </div>
+    </div>
+    <footer>
+        <p>Desenvolvido por Amanda Lisboa</p>
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
